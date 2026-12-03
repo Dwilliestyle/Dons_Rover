@@ -37,7 +37,7 @@
     display_timeout: 30.0      # seconds - turn off display after inactivity
     
     # Odometry Settings
-    publish_rate: 20.0         # Hz - odometry publishing frequency
+    publish_rate: 30.0         # Hz - odometry publishing frequency
     pub_odom_tf: true          # whether to publish odom->base_footprint transform
     odom_frame: 'odom'         # odometry frame name
     base_footprint_frame: 'base_footprint'  # robot base footprint frame
