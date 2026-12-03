@@ -8,6 +8,13 @@ slam_toolbox:
     ceres_dogleg_type: TRADITIONAL_DOGLEG
     ceres_loss_function: None
 
+    mode: mapping
+    resolution: 0.05            # matches your Cartographer occupancy grid
+    max_laser_range: 12.0       # LD19 max range
+    map_update_interval: 1.0    # refresh /map faster in RViz
+    throttle_scans: 1
+    debug_logging: false
+
     # Timing
     transform_publish_period: 0.02
     tf_buffer_duration: 30.0
@@ -19,8 +26,8 @@ slam_toolbox:
     scan_topic: /scan
     use_scan_matching: true
     use_scan_barycenter: true
-    minimum_travel_distance: 0.5
-    minimum_travel_heading: 0.5
+    minimum_travel_distance: 0.2
+    minimum_travel_heading: 0.2
     scan_buffer_size: 10
     scan_buffer_maximum_scan_distance: 10.0
     link_match_minimum_response_fine: 0.05
