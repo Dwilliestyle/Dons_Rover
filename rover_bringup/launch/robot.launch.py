@@ -71,17 +71,17 @@ def generate_launch_description():
         
         # OLED Display Node
         # Updates the rover's OLED display with status info
-        # Node(
-        #     package='rover_utils',
-        #     executable='oled_display.py',
-        #     name='oled_display',
-        #     parameters=[
-        #         config_file,
-        #         {'use_sim_time': use_sim_time}
-        #     ],
-        #     output='screen',
-        #     emulate_tty=True,
-        # ),
+        Node(
+            package='rover_utils',
+            executable='oled_display.py',
+            name='oled_display',
+            parameters=[
+                config_file,
+                {'use_sim_time': use_sim_time}
+            ],
+            output='screen',
+            emulate_tty=True,
+        ),
         
         # Odometry Publisher Node
         # Publishes odometry and transforms from wheel encoders
